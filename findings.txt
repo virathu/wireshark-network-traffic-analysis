@@ -1,0 +1,24 @@
+WIRESHARK NETWORK TRAFFIC ANALYSIS – FINDINGS
+
+1. Captured network traffic using Wireshark.
+
+2. Used the HTTP display filter to identify HTTP packets.
+
+3. Observed HTTP GET requests generated while visiting NeverSSL.
+
+4. Identified HTTP response codes:
+   - 200 OK: Successful HTTP request.
+   - 301 Moved Permanently: Permanent redirection.
+
+5. Inspected packet details, including source and destination IP addresses.
+
+WHAT I LEARNED:
+
+- How network packets are captured.
+- How HTTP communication works.
+- How to filter network traffic.
+- How to inspect packet information using Wireshark.
+
+CONCLUSION:
+
+This practical exercise helped me understand basic network traffic analysis and how Wireshark can be used as a cybersecurity tool.
